@@ -296,12 +296,12 @@ h2.sp.go .ch{opacity:1;animation:flip .8s var(--ease) both;animation-delay:calc(
 <div class="wy" id="wy" hidden></div>
 <p class="note">I am early in my career, and I would rather show real work than claim more than I have done.</p></div><div class="tape t2" aria-hidden="true"><div>CREATIVE ✦ EAGER TO LEARN ✦ PRACTICAL ✦ ATTENTION TO DETAIL ✦ FOCUSED ON RESULTS ✦ EARLY IN MY CAREER, ALL IN ON THE WORK ✦ CREATIVE ✦ EAGER TO LEARN ✦ PRACTICAL ✦ ATTENTION TO DETAIL ✦ FOCUSED ON RESULTS ✦ EARLY IN MY CAREER, ALL IN ON THE WORK ✦ </div></div></section>
 <section id="contact" class="ik"><div id="meadow" aria-hidden="true"></div><div class="scrim" aria-hidden="true"></div><div class="in"><h2 data-r>Let’s build something measurable.</h2>
-<div class="ct"><a class="btn g telx" href="tel:+918860042554">Call +91 88600 42554</a><a class="btn wa" href="https://wa.me/918860042554?text=Hi%20Rohit%2C%20I%20found%20your%20portfolio." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><a class="btn o mailx" href="mailto:whyme1925249@gmail.com">whyme1925249@gmail.com</a><a class="btn o pdfx" href="portfolio.pdf" download>Download portfolio PDF</a></div>
+<div class="ct"><a class="btn g telx" href="tel:+918860042554">Call +91 88600 42554</a><a class="btn wa" href="https://wa.me/918860042554?text=Hi%20Rohit%2C%20I%20found%20your%20portfolio." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><a class="btn o mailx" href="mailto:whyme1925249@gmail.com">whyme1925249@gmail.com</a><a class="btn o pdfx" href="Rohit-Kumar-Prajapati-Resume.pdf" download>Download resume</a></div>
 <!-- ADD LINKEDIN HERE LATER: <a class="btn o" href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">LinkedIn</a> -->
 <p class="lead">Delhi, India</p></div></section>
 </main>
 <footer>© 2026 Rohit Kumar Prajapati. Delhi, India.</footer>
-<div id="sb"><a class="telx" href="tel:+918860042554">Call</a><a class="wa" href="https://wa.me/918860042554?text=Hi%20Rohit%2C%20I%20found%20your%20portfolio." target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="mailx" href="mailto:whyme1925249@gmail.com">Email</a><a class="pdfx" href="portfolio.pdf" download>PDF</a></div>
+<div id="sb"><a class="telx" href="tel:+918860042554">Call</a><a class="wa" href="https://wa.me/918860042554?text=Hi%20Rohit%2C%20I%20found%20your%20portfolio." target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="mailx" href="mailto:whyme1925249@gmail.com">Email</a><a class="pdfx" href="Rohit-Kumar-Prajapati-Resume.pdf" download>Resume</a></div>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button id="lc" aria-label="Close">Close</button><button id="lp" aria-label="Previous">‹</button><button id="ln" aria-label="Next">›</button><img alt=""><p></p></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
@@ -329,7 +329,7 @@ const ng=$('#ndg');if('IntersectionObserver' in window)new IntersectionObserver(
 $$('.ba').forEach(b=>{const i=$('input',b);i.oninput=()=>b.style.setProperty('--p',i.value+'%')});
 $$('.mailx').forEach(m=>m.onclick=e=>{if(!mob){e.preventDefault();open('https://mail.google.com/mail/?view=cm&fs=1&to=whyme1925249@gmail.com&su='+encodeURIComponent('Hello Rohit'),'_blank','noopener')}});
 $$('.telx').forEach(m=>m.onclick=e=>{if(!mob&&navigator.clipboard){e.preventDefault();navigator.clipboard.writeText('+918860042554').then(()=>m.textContent='Copied: +91 88600 42554')}});
-if(location.protocol.startsWith('http'))fetch('portfolio.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)$$('.pdfx').forEach(x=>x.hidden=true)}).catch(()=>$$('.pdfx').forEach(x=>x.hidden=true));
+if(location.protocol.startsWith('http'))fetch('Rohit-Kumar-Prajapati-Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok)$$('.pdfx').forEach(x=>x.hidden=true)}).catch(()=>$$('.pdfx').forEach(x=>x.hidden=true));
 const LB=$('#lb'),li=$('img',LB),lp=$('p',LB),G=$$('.sc img,.gr img,.gr4 img,.ph img');let k=0;
 const show=n=>{k=(n+G.length)%G.length;li.src=G[k].src;li.alt=G[k].alt;lp.textContent=G[k].alt;LB.classList.add('on')};
 G.forEach((g,n)=>{g.tabIndex=0;g.onclick=()=>show(n);g.onkeydown=e=>e.key=='Enter'&&show(n)});
@@ -1638,7 +1638,7 @@ const burst=(x,y,n=18)=>{if(rm)return;for(let i=0;i<n;i++){const d=document.crea
 document.addEventListener('click',e=>{const t=e.target.closest('.btn,.pill a,.pills button,.nx,#sb a,.chip,.pol a,.sk a,.cd a,#mb,.sun,.cw,#pf button');if(!t)return;const r=t.getBoundingClientRect();burst(e.detail?e.clientX:r.left+r.width/2,e.detail?e.clientY:r.top+r.height/2)},true);
 $$('.telx').forEach(b=>b.addEventListener('click',()=>toast(mob?'Calling Rohit ✦':'Number copied. Talk soon ✦')));
 $$('.mailx').forEach(b=>b.addEventListener('click',()=>toast(mob?'Opening your mail app ✦':'Opening Gmail ✦')));
-$$('.pdfx').forEach(b=>b.addEventListener('click',()=>toast('Downloading the portfolio ✦')));
+$$('.pdfx').forEach(b=>b.addEventListener('click',()=>toast('Downloading the resume ✦')));
 addEventListener('keydown',e=>{if(e.key==='g'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))burst(innerWidth/2,innerHeight/2,30)});
 /* hero: tap the sun for noon and midnight; tap a cube */
 const hero=$('#top'),ST=[['','Golden hour'],['noon','Noon'],['night','Midnight']];let si=0;
